@@ -1,9 +1,9 @@
 # Hi, I'm Suraguru 👋
 
-**Data Analyst | Power BI · SQL · Python· Excel**
+**Data Analyst | SQL · Python · Power BI · Excel | Generative AI** 
 
-Certified Data Analyst with 4+ years at Amazon in quality operations, KPI and SLA tracking, and stakeholder coordination. Skilled in SQL, Python, Power BI, and Excel, with hands-on experience in data cleaning, exploratory analysis, identifying trends, and building interactive dashboards.
-
+Certified Data Analyst with 4+ years at Amazon in quality operations, KPI and SLA tracking, and stakeholder coordination. Skilled in SQL, Python, Power BI, and Excel, with hands-on experience in data cleaning, exploratory analysis, identifying trends, and building interactive dashboards. Also exploring Generative AI, Large Language Models (LLMs), and prompt engineering to enhance analytical workflows and solve practical business problems
+ 
 ---
 
 ## 🔗 Connect With Me
@@ -26,6 +26,8 @@ Certified Data Analyst with 4+ years at Amazon in quality operations, KPI and SL
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge&logo=python&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-555555?style=for-the-badge)
 
 ---
 
